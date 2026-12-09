@@ -1,20 +1,20 @@
 {
-  "name": "traits",
-  "package": "traits",
-  "version": "1.0.0",
-  "title": "مكتبة traits — مكتبة traits للغة APL للغة APL",
-  "description": "مكتبة traits للغة APL. كلمات عربية للغة APL تلف حزمة traits.",
-  "entry": "traits_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "traits"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "traits"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-traits"
+ "name": "traits",
+ "package": "traits",
+ "version": "1.0.0",
+ "title": "مكتبة traits للغة APL",
+ "description": "مكتبة traits للغة APL. كلمات عربية للغة APL تلف حزمة traits.",
+ "entry": "traits_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "traits"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "traits"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-traits"
 }
